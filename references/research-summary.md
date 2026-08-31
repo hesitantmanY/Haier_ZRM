@@ -20,6 +20,12 @@
 
 3. **解蕴慧, 崔宏超.** 《企业家精神如何推动企业创新主体地位形成？》. 北京航空航天大学学报(社会科学版), 2023. — 以张瑞敏为案例，提出新时代企业家精神由民族精神和进取精神构成
 
+4. **Li Li.** *Optimization of HR Training Program: Case Company: Haier Group*. Vaasa UAS 学士论文, 2014. — 海尔培训体系：即时培训、海豚式升迁、10/10原则、海尔大学；证据为内蒙古分公司访谈+中文二手书，分支数据不代表集团
+
+5. **Liu, S. & Liu, W.** *The Role of New ICTs in the Internationalization of Firms: A Case Study of Haier*. 2003. — 市场链的ERP/BPR信息化底座、3T+3R体系、全球研发网络与24小时接力设计、BPR前后硬数据（交货36→10天等）
+
+> 4、5 两篇的海尔专属事实摘编见 `haier-hr-ict.md`。
+
 ## 一手来源
 
 - 《永恒的活火》（中国财政经济出版社/湛庐文化，2023年12月）— 与全球31位管理学家的18年对话录
